@@ -1,0 +1,21 @@
+﻿id_acao,linha_origem,id_avaliacao,campo,valor_anterior,valor_posterior,acao
+TRT001,150,AV0012,registro_completo,Registro duplicado,Removido,Remoção de duplicidade
+TRT002,151,AV0027,registro_completo,Registro duplicado,Removido,Remoção de duplicidade
+TRT003,152,AV0088,registro_completo,Registro duplicado,Removido,Remoção de duplicidade
+TRT004,102,AV0103,esclarecimento,E,e,Normalização textual
+TRT005,3,AV0004,emergencia, c ,c,Normalização textual
+TRT006,91,AV0092,emergencia,C,c,Normalização textual
+TRT007,50,AV0051,comunicacao_efetiva, e ,e,Normalização textual
+TRT008,52,AV0053,id_atendente,AT999,AT018,Resolução por conferência simulada
+TRT009,142,AV0143,id_atendente,AT999,AT023,Resolução por conferência simulada
+TRT010,114,AV0115,id_avaliacao,,AV0115,Resolução por conferência simulada
+TRT011,128,AV0129,id_avaliacao,,AV0129,Resolução por conferência simulada
+TRT012,106,AV0107,scripts,x,e,Resolução por conferência simulada
+TRT013,64,AV0065,scripts,?,c,Resolução por conferência simulada
+TRT014,133,AV0134,escrita,erro,c,Resolução por conferência simulada
+TRT015,119,AV0120,esclarecimento,9,c,Resolução por conferência simulada
+TRT016,24,AV0025,competencia,2026-13,2026-11,Resolução por conferência simulada
+TRT017,144,AV0145,competencia,2026-00,2026-12,Resolução por conferência simulada
+TRT018,3,AV0004,emergencia,c,e,Conferência semântica simulada
+TRT019,50,AV0051,comunicacao_efetiva,e,c,Conferência semântica simulada
+TRT020,102,AV0103,esclarecimento,e,c,Conferência semântica simulada

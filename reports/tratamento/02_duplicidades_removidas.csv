@@ -1,0 +1,4 @@
+﻿linha_origem,id_avaliacao,id_atendente,competencia,numero_avaliacao,dominio_servico,esclarecimento,emergencia,escrita,scripts,personalizacao,cortesia_confianca,comunicacao_efetiva,controle_emocional
+150,AV0012,AT004,2026-11,3,e,,c,c,e,c,c,c,c
+151,AV0027,AT009,2026-11,3,c,c,,c,e,c,c,c,c
+152,AV0088,AT005,2026-12,1,c,c,,c,,,c,c,c

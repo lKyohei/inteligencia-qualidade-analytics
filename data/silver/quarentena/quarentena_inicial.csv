@@ -1,0 +1,11 @@
+﻿linha_origem,id_avaliacao,id_atendente,competencia,numero_avaliacao,dominio_servico,esclarecimento,emergencia,escrita,scripts,personalizacao,cortesia_confianca,comunicacao_efetiva,controle_emocional,total_inconsistencias,motivo_quarentena,campos_afetados,status_tratamento
+24,AV0025,AT009,2026-13,1,e,c,,c,,c,c,e,c,1,Competência inválida,competencia,Aguardando conferência
+52,AV0053,AT999,2026-11,2,e,c,e,e,e,e,c,e,c,1,Registro órfão,id_atendente,Aguardando conferência
+64,AV0065,AT022,2026-11,2,c,c,,c,?,c,e,,c,1,Valor inválido,scripts,Aguardando conferência
+106,AV0107,AT011,2026-12,2,c,e,c,c,x,c,e,c,c,1,Valor inválido,scripts,Aguardando conferência
+114,,AT014,2026-12,1,c,,c,e,e,c,c,c,c,1,Registro incompleto,id_avaliacao,Aguardando conferência
+119,AV0120,AT015,2026-12,3,c,9,,c,,c,c,c,c,1,Valor inválido,esclarecimento,Aguardando conferência
+128,,AT018,2026-12,3,c,e,c,e,c,c,c,c,c,1,Registro incompleto,id_avaliacao,Aguardando conferência
+133,AV0134,AT020,2026-12,2,c,c,,erro,c,c,c,c,,1,Valor inválido,escrita,Aguardando conferência
+142,AV0143,AT999,2026-12,2,e,,,c,e,c,c,e,c,1,Registro órfão,id_atendente,Aguardando conferência
+144,AV0145,AT024,2026-00,1,c,e,c,c,c,c,c,e,,1,Competência inválida,competencia,Aguardando conferência

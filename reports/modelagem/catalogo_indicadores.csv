@@ -1,0 +1,9 @@
+﻿indicador,formula,unidade,fonte
+Total de avaliações,Contagem de avaliações distintas,Avaliações,fato_avaliacoes
+Total de erros,Soma dos erros identificados,Erros,fato_criterios
+Taxa de erro,Erros / Critérios avaliados * 100,%,fato_criterios
+Taxa de acerto,Acertos / Critérios avaliados * 100,%,fato_criterios
+Cobertura de critérios,Critérios avaliados / Critérios possíveis * 100,%,fato_criterios
+Erros por avaliação,Total de erros / Total de avaliações,Erros por avaliação,fato_avaliacoes
+Avaliações com erros,Contagem de avaliações com pelo menos um erro,Avaliações,fato_avaliacoes
+Atendentes avaliados,Contagem distinta de atendentes avaliados,Atendentes,fato_avaliacoes

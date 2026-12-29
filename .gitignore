@@ -1,0 +1,26 @@
+# Ambientes locais
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+# Arquivos operacionais e backups: nunca integrar ao repo publico
+**/teste com dados reais/
+**/teste_reais/
+**/backup/
+**/bronze_operacional/
+**/silver_operacional/
+**/gold_operacional/
+**/cadastros_restritos/
+*operacional*.ipynb
+*Operacional*.ipynb
+*.xlsx
+*.xls
+# PBIX exige auditoria especifica dos dados e metadados incorporados.
+*.pbix
+# Arquivos compactados e temporarios
+*.zip
+*.tmp
+~$*

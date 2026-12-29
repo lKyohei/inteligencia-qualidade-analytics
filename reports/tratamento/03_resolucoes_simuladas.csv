@@ -1,0 +1,11 @@
+﻿codigo,linha_origem,campo,valor_confirmado,valor_inconsistente,fonte_confirmacao,status
+INC02,52,id_atendente,AT018,AT999,Gabarito sintético,Aprovado
+INC02,142,id_atendente,AT023,AT999,Gabarito sintético,Aprovado
+INC03,114,id_avaliacao,AV0115,,Gabarito sintético,Aprovado
+INC03,128,id_avaliacao,AV0129,,Gabarito sintético,Aprovado
+INC04,106,scripts,e,x,Gabarito sintético,Aprovado
+INC04,64,scripts,c,?,Gabarito sintético,Aprovado
+INC04,133,escrita,c,erro,Gabarito sintético,Aprovado
+INC04,119,esclarecimento,c,9,Gabarito sintético,Aprovado
+INC06,24,competencia,2026-11,2026-13,Gabarito sintético,Aprovado
+INC06,144,competencia,2026-12,2026-00,Gabarito sintético,Aprovado

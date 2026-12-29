@@ -1,0 +1,16 @@
+﻿tabela,caminho,total_registros,total_colunas,tamanho_bytes,exportado
+dim_atendentes,/content/drive/MyDrive/inteligencia_qualidade_ciop/data/gold/dimensions/dim_atendentes.csv,25,2,422,True
+dim_calendario,/content/drive/MyDrive/inteligencia_qualidade_ciop/data/gold/dimensions/dim_calendario.csv,2,8,200,True
+dim_criterios,/content/drive/MyDrive/inteligencia_qualidade_ciop/data/gold/dimensions/dim_criterios.csv,9,4,391,True
+fato_avaliacoes,/content/drive/MyDrive/inteligencia_qualidade_ciop/data/gold/facts/fato_avaliacoes.csv,150,18,13430,True
+fato_criterios,/content/drive/MyDrive/inteligencia_qualidade_ciop/data/gold/facts/fato_criterios.csv,1350,13,69314,True
+gold_resumo_executivo,/content/drive/MyDrive/inteligencia_qualidade_ciop/data/gold/analytics/gold_resumo_executivo.csv,1,15,376,True
+gold_resumo_mensal,/content/drive/MyDrive/inteligencia_qualidade_ciop/data/gold/analytics/gold_resumo_mensal.csv,2,25,756,True
+gold_analise_criterios,/content/drive/MyDrive/inteligencia_qualidade_ciop/data/gold/analytics/gold_analise_criterios.csv,9,13,1100,True
+gold_criterios_mensais,/content/drive/MyDrive/inteligencia_qualidade_ciop/data/gold/analytics/gold_criterios_mensais.csv,18,23,3733,True
+gold_desempenho_individual,/content/drive/MyDrive/inteligencia_qualidade_ciop/data/gold/analytics/gold_desempenho_individual.csv,50,23,8532,True
+gold_perfil_individual,/content/drive/MyDrive/inteligencia_qualidade_ciop/data/gold/analytics/gold_perfil_individual.csv,450,22,67746,True
+gold_pareto_erros,/content/drive/MyDrive/inteligencia_qualidade_ciop/data/gold/analytics/gold_pareto_erros.csv,9,15,1451,True
+gold_classificacoes,/content/drive/MyDrive/inteligencia_qualidade_ciop/data/gold/analytics/gold_classificacoes.csv,8,5,419,True
+bi_avaliacoes,/content/drive/MyDrive/inteligencia_qualidade_ciop/data/gold/serving/bi_avaliacoes.csv,150,26,22653,True
+bi_criterios,/content/drive/MyDrive/inteligencia_qualidade_ciop/data/gold/serving/bi_criterios.csv,1350,24,195725,True

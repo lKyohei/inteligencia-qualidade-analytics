@@ -1,0 +1,18 @@
+﻿codigo,indice,coluna,valor_original,valor_alterado
+INC02,52,id_atendente,AT018,AT999
+INC02,142,id_atendente,AT023,AT999
+INC03,114,id_avaliacao,AV0115,
+INC03,128,id_avaliacao,AV0129,
+INC04,106,scripts,e,x
+INC04,64,scripts,c,?
+INC04,133,escrita,c,erro
+INC04,119,esclarecimento,c,9
+INC05,91,emergencia,c,C
+INC05,102,esclarecimento,c,E
+INC05,3,emergencia,e, c 
+INC05,50,comunicacao_efetiva,c, e 
+INC06,24,competencia,2026-11,2026-13
+INC06,144,competencia,2026-12,2026-00
+INC01,11,registro_completo,AV0012,Registro duplicado
+INC01,26,registro_completo,AV0027,Registro duplicado
+INC01,87,registro_completo,AV0088,Registro duplicado

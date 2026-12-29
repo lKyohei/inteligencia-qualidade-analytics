@@ -1,0 +1,16 @@
+﻿tabela,total_registros,total_colunas
+dim_atendentes,25,2
+dim_calendario,2,8
+dim_criterios,9,4
+fato_avaliacoes,150,18
+fato_criterios,1350,13
+gold_resumo_executivo,1,15
+gold_resumo_mensal,2,25
+gold_analise_criterios,9,13
+gold_criterios_mensais,18,23
+gold_desempenho_individual,50,23
+gold_perfil_individual,450,22
+gold_pareto_erros,9,15
+gold_classificacoes,8,5
+bi_avaliacoes,150,26
+bi_criterios,1350,24

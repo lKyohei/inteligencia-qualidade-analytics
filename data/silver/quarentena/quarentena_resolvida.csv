@@ -1,0 +1,11 @@
+﻿linha_origem,id_avaliacao,id_atendente,competencia,numero_avaliacao,dominio_servico,esclarecimento,emergencia,escrita,scripts,personalizacao,cortesia_confianca,comunicacao_efetiva,controle_emocional,total_inconsistencias,motivo_quarentena,campos_afetados,status_tratamento
+24,AV0025,AT009,2026-11,1,e,c,,c,,c,c,e,c,1,Competência inválida,competencia,Resolvido
+52,AV0053,AT018,2026-11,2,e,c,e,e,e,e,c,e,c,1,Registro órfão,id_atendente,Resolvido
+64,AV0065,AT022,2026-11,2,c,c,,c,c,c,e,,c,1,Valor inválido,scripts,Resolvido
+106,AV0107,AT011,2026-12,2,c,e,c,c,e,c,e,c,c,1,Valor inválido,scripts,Resolvido
+114,AV0115,AT014,2026-12,1,c,,c,e,e,c,c,c,c,1,Registro incompleto,id_avaliacao,Resolvido
+119,AV0120,AT015,2026-12,3,c,c,,c,,c,c,c,c,1,Valor inválido,esclarecimento,Resolvido
+128,AV0129,AT018,2026-12,3,c,e,c,e,c,c,c,c,c,1,Registro incompleto,id_avaliacao,Resolvido
+133,AV0134,AT020,2026-12,2,c,c,,c,c,c,c,c,,1,Valor inválido,escrita,Resolvido
+142,AV0143,AT023,2026-12,2,e,,,c,e,c,c,e,c,1,Registro órfão,id_atendente,Resolvido
+144,AV0145,AT024,2026-12,1,c,e,c,c,c,c,c,e,,1,Competência inválida,competencia,Resolvido

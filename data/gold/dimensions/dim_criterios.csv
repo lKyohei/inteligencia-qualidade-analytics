@@ -1,0 +1,10 @@
+﻿id_criterio,criterio,ordem_criterio,nome_criterio
+CR01,dominio_servico,1,Domínio de serviço
+CR02,esclarecimento,2,Esclarecimento
+CR03,emergencia,3,Emergência
+CR04,escrita,4,Escrita
+CR05,scripts,5,Scripts
+CR06,personalizacao,6,Personalização
+CR07,cortesia_confianca,7,Cortesia e confiança
+CR08,comunicacao_efetiva,8,Comunicação efetiva
+CR09,controle_emocional,9,Controle emocional

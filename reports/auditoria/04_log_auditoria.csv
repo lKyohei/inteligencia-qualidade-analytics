@@ -1,0 +1,18 @@
+﻿id_ocorrencia,linha_origem,id_avaliacao,tipo_inconsistencia,campo,valor_encontrado,acao_recomendada
+INC001,150,AV0012,Duplicidade,registro_completo,Registro repetido,Validar e remover cópia excedente
+INC002,151,AV0027,Duplicidade,registro_completo,Registro repetido,Validar e remover cópia excedente
+INC003,152,AV0088,Duplicidade,registro_completo,Registro repetido,Validar e remover cópia excedente
+INC004,114,,Registro incompleto,id_avaliacao,,Conferir informação na origem
+INC005,128,,Registro incompleto,id_avaliacao,,Conferir informação na origem
+INC006,52,AV0053,Registro órfão,id_atendente,AT999,Validar cadastro do atendente
+INC007,142,AV0143,Registro órfão,id_atendente,AT999,Validar cadastro do atendente
+INC008,102,AV0103,Despadronização textual,esclarecimento,E,Normalizar representação textual
+INC009,119,AV0120,Valor inválido,esclarecimento,9,Investigar valor na origem
+INC010,3,AV0004,Despadronização textual,emergencia, c ,Normalizar representação textual
+INC011,91,AV0092,Despadronização textual,emergencia,C,Normalizar representação textual
+INC012,133,AV0134,Valor inválido,escrita,erro,Investigar valor na origem
+INC013,64,AV0065,Valor inválido,scripts,?,Investigar valor na origem
+INC014,106,AV0107,Valor inválido,scripts,x,Investigar valor na origem
+INC015,50,AV0051,Despadronização textual,comunicacao_efetiva, e ,Normalizar representação textual
+INC016,24,AV0025,Competência inválida,competencia,2026-13,Conferir competência na origem
+INC017,144,AV0145,Competência inválida,competencia,2026-00,Conferir competência na origem

@@ -1,0 +1,17 @@
+﻿arquivo,camada,total_linhas,total_colunas,tamanho_kb,exportado
+data/bronze/escutas_sinteticas_brutas.csv,bronze,153,13,6.17,True
+data/reference/dim_atendentes.csv,reference,25,2,0.41,True
+data/reference/avaliacoes_sinteticas.csv,reference,150,4,3.43,True
+data/reference/escutas_sinteticas_limpas.csv,reference,150,13,6.06,True
+data/reference/criterios_sinteticos.csv,reference,1350,10,62.67,True
+data/reference/log_inconsistencias.csv,reference,17,5,0.61,True
+data/sandbox/resumo_mensal.csv,sandbox,2,13,0.45,True
+data/sandbox/resumo_criterios.csv,sandbox,9,9,0.8,True
+data/sandbox/criterios_mensais.csv,sandbox,18,9,1.28,True
+data/sandbox/comparativo_mensal.csv,sandbox,9,5,0.72,True
+data/sandbox/desempenho_individual.csv,sandbox,50,13,5.09,True
+data/sandbox/perfil_criterios.csv,sandbox,450,8,20.05,True
+data/sandbox/resultado_avaliacoes.csv,sandbox,150,16,12.31,True
+data/sandbox/resumo_classificacoes.csv,sandbox,4,3,0.15,True
+data/sandbox/classificacoes_mensais.csv,sandbox,8,4,0.36,True
+data/sandbox/pareto_criterios.csv,sandbox,9,11,1.14,True

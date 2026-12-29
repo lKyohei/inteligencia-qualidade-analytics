@@ -1,0 +1,8 @@
+﻿tipo_inconsistencia,estrategia_tratamento
+Duplicidade,Remoção automatizada
+Despadronização textual,Normalização automatizada
+Registro incompleto,Quarentena
+Registro órfão,Quarentena
+Valor inválido,Quarentena
+Competência inválida,Quarentena
+Competência fora do período,Quarentena

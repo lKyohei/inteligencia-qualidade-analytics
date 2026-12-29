@@ -1,0 +1,2 @@
+﻿total_avaliacoes,total_atendentes,total_competencias,total_criterios,total_corretos,total_erros,total_avaliados,total_nao_avaliados,avaliacoes_com_erros,avaliacoes_sem_erros,avaliacoes_sem_criterios_avaliados,taxa_erro_pct,taxa_acerto_pct,cobertura_pct,erros_por_avaliacao
+150,25,2,1350,970,245,1215,135,126,24,0,20.16460905349794,79.83539094650206,90.0,1.6333333333333333

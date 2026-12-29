@@ -1,0 +1,16 @@
+﻿tabela,estrutura_preservada,colunas_preservadas
+dim_atendentes,True,True
+dim_calendario,True,True
+dim_criterios,True,True
+fato_avaliacoes,True,True
+fato_criterios,True,True
+gold_resumo_executivo,True,True
+gold_resumo_mensal,True,True
+gold_analise_criterios,True,True
+gold_criterios_mensais,True,True
+gold_desempenho_individual,True,True
+gold_perfil_individual,True,True
+gold_pareto_erros,True,True
+gold_classificacoes,True,True
+bi_avaliacoes,True,True
+bi_criterios,True,True

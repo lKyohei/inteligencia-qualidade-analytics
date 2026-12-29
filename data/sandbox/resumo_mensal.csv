@@ -1,0 +1,3 @@
+﻿competencia,total_avaliacoes,total_registros,total_corretos,total_erros,total_nao_avaliados,total_avaliados,taxa_erro_pct,taxa_acerto_pct,cobertura_pct,erros_por_avaliacao,variacao_taxa_erro_pp,variacao_relativa_erro_pct
+2026-11,75,675,479,134,62,613,21.859706362153343,78.14029363784665,90.81481481481481,1.7866666666666666,,
+2026-12,75,675,491,111,73,602,18.438538205980066,81.56146179401993,89.18518518518519,1.48,-3.4211681561732767,-15.650567759210588

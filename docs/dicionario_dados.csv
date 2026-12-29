@@ -1,0 +1,139 @@
+﻿arquivo,variavel,tipo_dado,total_nulos,valores_distintos,descricao
+data/bronze/escutas_sinteticas_brutas.csv,id_avaliacao,object,2,148,Identificador único da avaliação.
+data/bronze/escutas_sinteticas_brutas.csv,id_atendente,object,0,26,Identificador único do atendente sintético.
+data/bronze/escutas_sinteticas_brutas.csv,competencia,object,0,4,Período de referência no formato AAAA-MM.
+data/bronze/escutas_sinteticas_brutas.csv,numero_avaliacao,int64,0,3,Número sequencial da avaliação mensal.
+data/bronze/escutas_sinteticas_brutas.csv,dominio_servico,object,6,2,Resultado do critério dominio_servico: c = correto; e = erro; ausente = não avaliado.
+data/bronze/escutas_sinteticas_brutas.csv,esclarecimento,object,16,4,Resultado do critério esclarecimento: c = correto; e = erro; ausente = não avaliado.
+data/bronze/escutas_sinteticas_brutas.csv,emergencia,object,71,4,Resultado do critério emergencia: c = correto; e = erro; ausente = não avaliado.
+data/bronze/escutas_sinteticas_brutas.csv,escrita,object,6,3,Resultado do critério escrita: c = correto; e = erro; ausente = não avaliado.
+data/bronze/escutas_sinteticas_brutas.csv,scripts,object,12,4,Resultado do critério scripts: c = correto; e = erro; ausente = não avaliado.
+data/bronze/escutas_sinteticas_brutas.csv,personalizacao,object,8,2,Resultado do critério personalizacao: c = correto; e = erro; ausente = não avaliado.
+data/bronze/escutas_sinteticas_brutas.csv,cortesia_confianca,object,5,2,Resultado do critério cortesia_confianca: c = correto; e = erro; ausente = não avaliado.
+data/bronze/escutas_sinteticas_brutas.csv,comunicacao_efetiva,object,10,3,Resultado do critério comunicacao_efetiva: c = correto; e = erro; ausente = não avaliado.
+data/bronze/escutas_sinteticas_brutas.csv,controle_emocional,object,6,2,Resultado do critério controle_emocional: c = correto; e = erro; ausente = não avaliado.
+data/reference/dim_atendentes.csv,id_atendente,object,0,25,Identificador único do atendente sintético.
+data/reference/dim_atendentes.csv,turno,object,0,1,Turno de trabalho do atendente.
+data/reference/avaliacoes_sinteticas.csv,id_avaliacao,object,0,150,Identificador único da avaliação.
+data/reference/avaliacoes_sinteticas.csv,id_atendente,object,0,25,Identificador único do atendente sintético.
+data/reference/avaliacoes_sinteticas.csv,competencia,object,0,2,Período de referência no formato AAAA-MM.
+data/reference/avaliacoes_sinteticas.csv,numero_avaliacao,int64,0,3,Número sequencial da avaliação mensal.
+data/reference/escutas_sinteticas_limpas.csv,id_avaliacao,object,0,150,Identificador único da avaliação.
+data/reference/escutas_sinteticas_limpas.csv,id_atendente,object,0,25,Identificador único do atendente sintético.
+data/reference/escutas_sinteticas_limpas.csv,competencia,object,0,2,Período de referência no formato AAAA-MM.
+data/reference/escutas_sinteticas_limpas.csv,numero_avaliacao,int64,0,3,Número sequencial da avaliação mensal.
+data/reference/escutas_sinteticas_limpas.csv,dominio_servico,object,6,2,Resultado do critério dominio_servico: c = correto; e = erro; ausente = não avaliado.
+data/reference/escutas_sinteticas_limpas.csv,esclarecimento,object,15,2,Resultado do critério esclarecimento: c = correto; e = erro; ausente = não avaliado.
+data/reference/escutas_sinteticas_limpas.csv,emergencia,object,69,2,Resultado do critério emergencia: c = correto; e = erro; ausente = não avaliado.
+data/reference/escutas_sinteticas_limpas.csv,escrita,object,6,2,Resultado do critério escrita: c = correto; e = erro; ausente = não avaliado.
+data/reference/escutas_sinteticas_limpas.csv,scripts,object,11,2,Resultado do critério scripts: c = correto; e = erro; ausente = não avaliado.
+data/reference/escutas_sinteticas_limpas.csv,personalizacao,object,7,2,Resultado do critério personalizacao: c = correto; e = erro; ausente = não avaliado.
+data/reference/escutas_sinteticas_limpas.csv,cortesia_confianca,object,5,2,Resultado do critério cortesia_confianca: c = correto; e = erro; ausente = não avaliado.
+data/reference/escutas_sinteticas_limpas.csv,comunicacao_efetiva,object,10,2,Resultado do critério comunicacao_efetiva: c = correto; e = erro; ausente = não avaliado.
+data/reference/escutas_sinteticas_limpas.csv,controle_emocional,object,6,2,Resultado do critério controle_emocional: c = correto; e = erro; ausente = não avaliado.
+data/reference/criterios_sinteticos.csv,id_avaliacao,object,0,150,Identificador único da avaliação.
+data/reference/criterios_sinteticos.csv,id_atendente,object,0,25,Identificador único do atendente sintético.
+data/reference/criterios_sinteticos.csv,competencia,object,0,2,Período de referência no formato AAAA-MM.
+data/reference/criterios_sinteticos.csv,numero_avaliacao,int64,0,3,Número sequencial da avaliação mensal.
+data/reference/criterios_sinteticos.csv,criterio,object,0,9,Aspecto qualitativo analisado na avaliação.
+data/reference/criterios_sinteticos.csv,resultado,object,135,2,Pendente de documentação
+data/reference/criterios_sinteticos.csv,correto,int64,0,2,Pendente de documentação
+data/reference/criterios_sinteticos.csv,erro,int64,0,2,Pendente de documentação
+data/reference/criterios_sinteticos.csv,nao_avaliado,int64,0,2,Pendente de documentação
+data/reference/criterios_sinteticos.csv,avaliado,int64,0,2,Pendente de documentação
+data/reference/log_inconsistencias.csv,codigo,object,0,6,Pendente de documentação
+data/reference/log_inconsistencias.csv,indice,int64,0,17,Pendente de documentação
+data/reference/log_inconsistencias.csv,coluna,object,0,9,Pendente de documentação
+data/reference/log_inconsistencias.csv,valor_original,object,0,11,Pendente de documentação
+data/reference/log_inconsistencias.csv,valor_alterado,object,2,12,Pendente de documentação
+data/sandbox/resumo_mensal.csv,competencia,object,0,2,Período de referência no formato AAAA-MM.
+data/sandbox/resumo_mensal.csv,total_avaliacoes,int64,0,1,Pendente de documentação
+data/sandbox/resumo_mensal.csv,total_registros,int64,0,1,Pendente de documentação
+data/sandbox/resumo_mensal.csv,total_corretos,int64,0,2,Quantidade de critérios marcados como corretos.
+data/sandbox/resumo_mensal.csv,total_erros,int64,0,2,Quantidade de critérios marcados como erro.
+data/sandbox/resumo_mensal.csv,total_nao_avaliados,int64,0,2,Pendente de documentação
+data/sandbox/resumo_mensal.csv,total_avaliados,int64,0,2,Quantidade de critérios efetivamente avaliados.
+data/sandbox/resumo_mensal.csv,taxa_erro_pct,float64,0,2,Percentual de erros entre critérios avaliados.
+data/sandbox/resumo_mensal.csv,taxa_acerto_pct,float64,0,2,Percentual de acertos entre critérios avaliados.
+data/sandbox/resumo_mensal.csv,cobertura_pct,float64,0,2,Percentual de critérios efetivamente avaliados.
+data/sandbox/resumo_mensal.csv,erros_por_avaliacao,float64,0,2,Pendente de documentação
+data/sandbox/resumo_mensal.csv,variacao_taxa_erro_pp,float64,1,1,Pendente de documentação
+data/sandbox/resumo_mensal.csv,variacao_relativa_erro_pct,float64,1,1,Pendente de documentação
+data/sandbox/resumo_criterios.csv,criterio,object,0,9,Aspecto qualitativo analisado na avaliação.
+data/sandbox/resumo_criterios.csv,total_registros,int64,0,1,Pendente de documentação
+data/sandbox/resumo_criterios.csv,total_corretos,int64,0,9,Quantidade de critérios marcados como corretos.
+data/sandbox/resumo_criterios.csv,total_erros,int64,0,9,Quantidade de critérios marcados como erro.
+data/sandbox/resumo_criterios.csv,total_nao_avaliados,int64,0,7,Pendente de documentação
+data/sandbox/resumo_criterios.csv,total_avaliados,int64,0,7,Quantidade de critérios efetivamente avaliados.
+data/sandbox/resumo_criterios.csv,taxa_erro_pct,float64,0,9,Percentual de erros entre critérios avaliados.
+data/sandbox/resumo_criterios.csv,taxa_acerto_pct,float64,0,9,Percentual de acertos entre critérios avaliados.
+data/sandbox/resumo_criterios.csv,cobertura_pct,float64,0,7,Percentual de critérios efetivamente avaliados.
+data/sandbox/criterios_mensais.csv,competencia,object,0,2,Período de referência no formato AAAA-MM.
+data/sandbox/criterios_mensais.csv,criterio,object,0,9,Aspecto qualitativo analisado na avaliação.
+data/sandbox/criterios_mensais.csv,total_registros,int64,0,1,Pendente de documentação
+data/sandbox/criterios_mensais.csv,total_corretos,int64,0,15,Quantidade de critérios marcados como corretos.
+data/sandbox/criterios_mensais.csv,total_erros,int64,0,12,Quantidade de critérios marcados como erro.
+data/sandbox/criterios_mensais.csv,total_nao_avaliados,int64,0,9,Pendente de documentação
+data/sandbox/criterios_mensais.csv,total_avaliados,int64,0,9,Quantidade de critérios efetivamente avaliados.
+data/sandbox/criterios_mensais.csv,taxa_erro_pct,float64,0,17,Percentual de erros entre critérios avaliados.
+data/sandbox/criterios_mensais.csv,cobertura_pct,float64,0,9,Percentual de critérios efetivamente avaliados.
+data/sandbox/comparativo_mensal.csv,criterio,object,0,9,Aspecto qualitativo analisado na avaliação.
+data/sandbox/comparativo_mensal.csv,2026-11,float64,0,9,Pendente de documentação
+data/sandbox/comparativo_mensal.csv,2026-12,float64,0,8,Pendente de documentação
+data/sandbox/comparativo_mensal.csv,variacao_pp,float64,0,9,Pendente de documentação
+data/sandbox/comparativo_mensal.csv,situacao,object,0,2,Pendente de documentação
+data/sandbox/desempenho_individual.csv,id_atendente,object,0,25,Identificador único do atendente sintético.
+data/sandbox/desempenho_individual.csv,competencia,object,0,2,Período de referência no formato AAAA-MM.
+data/sandbox/desempenho_individual.csv,total_avaliacoes,int64,0,1,Pendente de documentação
+data/sandbox/desempenho_individual.csv,total_registros,int64,0,1,Pendente de documentação
+data/sandbox/desempenho_individual.csv,total_corretos,int64,0,8,Quantidade de critérios marcados como corretos.
+data/sandbox/desempenho_individual.csv,total_erros,int64,0,10,Quantidade de critérios marcados como erro.
+data/sandbox/desempenho_individual.csv,total_avaliados,int64,0,5,Quantidade de critérios efetivamente avaliados.
+data/sandbox/desempenho_individual.csv,total_nao_avaliados,int64,0,5,Pendente de documentação
+data/sandbox/desempenho_individual.csv,taxa_erro_pct,float64,0,24,Percentual de erros entre critérios avaliados.
+data/sandbox/desempenho_individual.csv,taxa_acerto_pct,float64,0,24,Percentual de acertos entre critérios avaliados.
+data/sandbox/desempenho_individual.csv,cobertura_pct,float64,0,5,Percentual de critérios efetivamente avaliados.
+data/sandbox/desempenho_individual.csv,erros_por_avaliacao,float64,0,10,Pendente de documentação
+data/sandbox/desempenho_individual.csv,turno,object,0,1,Turno de trabalho do atendente.
+data/sandbox/perfil_criterios.csv,id_atendente,object,0,25,Identificador único do atendente sintético.
+data/sandbox/perfil_criterios.csv,competencia,object,0,2,Período de referência no formato AAAA-MM.
+data/sandbox/perfil_criterios.csv,criterio,object,0,9,Aspecto qualitativo analisado na avaliação.
+data/sandbox/perfil_criterios.csv,total_registros,int64,0,1,Pendente de documentação
+data/sandbox/perfil_criterios.csv,total_erros,int64,0,4,Quantidade de critérios marcados como erro.
+data/sandbox/perfil_criterios.csv,total_corretos,int64,0,4,Quantidade de critérios marcados como corretos.
+data/sandbox/perfil_criterios.csv,total_avaliados,int64,0,4,Quantidade de critérios efetivamente avaliados.
+data/sandbox/perfil_criterios.csv,taxa_erro_pct,float64,3,5,Percentual de erros entre critérios avaliados.
+data/sandbox/resultado_avaliacoes.csv,id_avaliacao,object,0,150,Identificador único da avaliação.
+data/sandbox/resultado_avaliacoes.csv,id_atendente,object,0,25,Identificador único do atendente sintético.
+data/sandbox/resultado_avaliacoes.csv,competencia,object,0,2,Período de referência no formato AAAA-MM.
+data/sandbox/resultado_avaliacoes.csv,numero_avaliacao,int64,0,3,Número sequencial da avaliação mensal.
+data/sandbox/resultado_avaliacoes.csv,total_criterios,int64,0,1,Pendente de documentação
+data/sandbox/resultado_avaliacoes.csv,total_corretos,int64,0,7,Quantidade de critérios marcados como corretos.
+data/sandbox/resultado_avaliacoes.csv,total_erros,int64,0,6,Quantidade de critérios marcados como erro.
+data/sandbox/resultado_avaliacoes.csv,total_nao_avaliados,int64,0,4,Pendente de documentação
+data/sandbox/resultado_avaliacoes.csv,total_avaliados,int64,0,4,Quantidade de critérios efetivamente avaliados.
+data/sandbox/resultado_avaliacoes.csv,taxa_erro_pct,float64,0,13,Percentual de erros entre critérios avaliados.
+data/sandbox/resultado_avaliacoes.csv,taxa_acerto_pct,float64,0,13,Percentual de acertos entre critérios avaliados.
+data/sandbox/resultado_avaliacoes.csv,cobertura_pct,float64,0,4,Percentual de critérios efetivamente avaliados.
+data/sandbox/resultado_avaliacoes.csv,possui_erro,int64,0,2,Pendente de documentação
+data/sandbox/resultado_avaliacoes.csv,sem_erros,int64,0,2,Pendente de documentação
+data/sandbox/resultado_avaliacoes.csv,sem_avaliacao,int64,0,1,Pendente de documentação
+data/sandbox/resultado_avaliacoes.csv,classificacao_simulada,object,0,4,Classificação experimental baseada em erros.
+data/sandbox/resumo_classificacoes.csv,classificacao_simulada,object,0,4,Classificação experimental baseada em erros.
+data/sandbox/resumo_classificacoes.csv,total_avaliacoes,int64,0,4,Pendente de documentação
+data/sandbox/resumo_classificacoes.csv,percentual,float64,0,4,Pendente de documentação
+data/sandbox/classificacoes_mensais.csv,competencia,object,0,2,Período de referência no formato AAAA-MM.
+data/sandbox/classificacoes_mensais.csv,classificacao_simulada,object,0,4,Classificação experimental baseada em erros.
+data/sandbox/classificacoes_mensais.csv,total_avaliacoes,int64,0,7,Pendente de documentação
+data/sandbox/classificacoes_mensais.csv,percentual,float64,0,7,Pendente de documentação
+data/sandbox/pareto_criterios.csv,criterio,object,0,9,Aspecto qualitativo analisado na avaliação.
+data/sandbox/pareto_criterios.csv,total_registros,int64,0,1,Pendente de documentação
+data/sandbox/pareto_criterios.csv,total_corretos,int64,0,9,Quantidade de critérios marcados como corretos.
+data/sandbox/pareto_criterios.csv,total_erros,int64,0,9,Quantidade de critérios marcados como erro.
+data/sandbox/pareto_criterios.csv,total_nao_avaliados,int64,0,7,Pendente de documentação
+data/sandbox/pareto_criterios.csv,total_avaliados,int64,0,7,Quantidade de critérios efetivamente avaliados.
+data/sandbox/pareto_criterios.csv,taxa_erro_pct,float64,0,9,Percentual de erros entre critérios avaliados.
+data/sandbox/pareto_criterios.csv,taxa_acerto_pct,float64,0,9,Percentual de acertos entre critérios avaliados.
+data/sandbox/pareto_criterios.csv,cobertura_pct,float64,0,7,Percentual de critérios efetivamente avaliados.
+data/sandbox/pareto_criterios.csv,participacao_erros_pct,float64,0,9,Pendente de documentação
+data/sandbox/pareto_criterios.csv,participacao_acumulada_pct,float64,0,9,Pendente de documentação

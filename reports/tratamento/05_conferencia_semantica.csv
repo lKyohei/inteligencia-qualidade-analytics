@@ -1,0 +1,4 @@
+﻿linha_origem,id_avaliacao,campo,valor_anterior,valor_posterior,acao
+3,AV0004,emergencia,c,e,Conferência semântica simulada
+50,AV0051,comunicacao_efetiva,e,c,Conferência semântica simulada
+102,AV0103,esclarecimento,e,c,Conferência semântica simulada

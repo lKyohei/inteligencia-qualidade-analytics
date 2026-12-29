@@ -1,0 +1,19 @@
+﻿competencia,id_criterio,total_criterios,total_corretos,total_erros,total_avaliados,total_nao_avaliados,taxa_erro_pct,taxa_acerto_pct,cobertura_pct,criterio,ordem_criterio,nome_criterio,data_competencia,ano,mes,trimestre,ordem_temporal,nome_mes,mes_ano,variacao_taxa_erro_pp,variacao_total_erros,situacao_evolucao
+2026-11,CR01,75,55,17,72,3,23.61111111111111,76.38888888888889,96.0,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026,,,Sem comparação
+2026-12,CR01,75,62,10,72,3,13.88888888888889,86.11111111111111,96.0,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026,-9.722222222222221,-7.0,Redução da taxa de erro
+2026-11,CR02,75,57,10,67,8,14.925373134328357,85.07462686567165,89.33333333333333,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026,,,Sem comparação
+2026-12,CR02,75,57,11,68,7,16.176470588235293,83.82352941176471,90.66666666666666,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026,1.2510974539069366,1.0,Aumento da taxa de erro
+2026-11,CR03,75,35,10,45,30,22.22222222222222,77.77777777777779,60.0,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026,,,Sem comparação
+2026-12,CR03,75,33,3,36,39,8.333333333333332,91.66666666666666,48.0,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026,-13.88888888888889,-7.0,Redução da taxa de erro
+2026-11,CR04,75,44,30,74,1,40.54054054054054,59.45945945945946,98.66666666666667,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026,,,Sem comparação
+2026-12,CR04,75,42,28,70,5,40.0,60.0,93.33333333333333,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026,-0.5405405405405403,-2.0,Redução da taxa de erro
+2026-11,CR05,75,38,30,68,7,44.11764705882353,55.88235294117647,90.66666666666666,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026,,,Sem comparação
+2026-12,CR05,75,53,18,71,4,25.352112676056336,74.64788732394366,94.66666666666667,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026,-18.765534382767193,-12.0,Redução da taxa de erro
+2026-11,CR06,75,64,8,72,3,11.11111111111111,88.88888888888889,96.0,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026,,,Sem comparação
+2026-12,CR06,75,61,10,71,4,14.084507042253522,85.91549295774648,94.66666666666667,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026,2.973395931142411,2.0,Aumento da taxa de erro
+2026-11,CR07,75,67,6,73,2,8.21917808219178,91.78082191780823,97.33333333333334,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026,,,Sem comparação
+2026-12,CR07,75,67,5,72,3,6.944444444444445,93.05555555555556,96.0,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026,-1.2747336377473353,-1.0,Redução da taxa de erro
+2026-11,CR08,75,50,20,70,5,28.57142857142857,71.42857142857143,93.33333333333333,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026,,,Sem comparação
+2026-12,CR08,75,49,21,70,5,30.0,70.0,93.33333333333333,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026,1.4285714285714306,1.0,Aumento da taxa de erro
+2026-11,CR09,75,69,3,72,3,4.166666666666666,95.83333333333334,96.0,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026,,,Sem comparação
+2026-12,CR09,75,67,5,72,3,6.944444444444445,93.05555555555556,96.0,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026,2.7777777777777786,2.0,Aumento da taxa de erro

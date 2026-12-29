@@ -1,0 +1,451 @@
+﻿id_atendente,competencia,id_criterio,total_criterios,total_corretos,total_erros,total_avaliados,total_nao_avaliados,taxa_erro_pct,taxa_acerto_pct,cobertura_pct,turno,criterio,ordem_criterio,nome_criterio,data_competencia,ano,mes,trimestre,ordem_temporal,nome_mes,mes_ano
+AT001,2026-11,CR01,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT001,2026-11,CR02,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT001,2026-11,CR03,3,1,1,2,1,50.0,50.0,66.66666666666666,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT001,2026-11,CR04,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT001,2026-11,CR05,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT001,2026-11,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT001,2026-11,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT001,2026-11,CR08,3,3,0,3,0,0.0,100.0,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT001,2026-11,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT001,2026-12,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT001,2026-12,CR02,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT001,2026-12,CR03,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT001,2026-12,CR04,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT001,2026-12,CR05,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT001,2026-12,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT001,2026-12,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT001,2026-12,CR08,3,3,0,3,0,0.0,100.0,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT001,2026-12,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT002,2026-11,CR01,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT002,2026-11,CR02,3,3,0,3,0,0.0,100.0,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT002,2026-11,CR03,3,1,1,2,1,50.0,50.0,66.66666666666666,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT002,2026-11,CR04,3,3,0,3,0,0.0,100.0,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT002,2026-11,CR05,3,0,2,2,1,100.0,0.0,66.66666666666666,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT002,2026-11,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT002,2026-11,CR07,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT002,2026-11,CR08,3,3,0,3,0,0.0,100.0,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT002,2026-11,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT002,2026-12,CR01,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT002,2026-12,CR02,3,3,0,3,0,0.0,100.0,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT002,2026-12,CR03,3,1,1,2,1,50.0,50.0,66.66666666666666,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT002,2026-12,CR04,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT002,2026-12,CR05,3,3,0,3,0,0.0,100.0,100.0,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT002,2026-12,CR06,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT002,2026-12,CR07,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT002,2026-12,CR08,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT002,2026-12,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT003,2026-11,CR01,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT003,2026-11,CR02,3,3,0,3,0,0.0,100.0,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT003,2026-11,CR03,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT003,2026-11,CR04,3,1,1,2,1,50.0,50.0,66.66666666666666,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT003,2026-11,CR05,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT003,2026-11,CR06,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT003,2026-11,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT003,2026-11,CR08,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT003,2026-11,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT003,2026-12,CR01,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT003,2026-12,CR02,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT003,2026-12,CR03,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT003,2026-12,CR04,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT003,2026-12,CR05,3,3,0,3,0,0.0,100.0,100.0,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT003,2026-12,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT003,2026-12,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT003,2026-12,CR08,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT003,2026-12,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT004,2026-11,CR01,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT004,2026-11,CR02,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT004,2026-11,CR03,3,3,0,3,0,0.0,100.0,100.0,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT004,2026-11,CR04,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT004,2026-11,CR05,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT004,2026-11,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT004,2026-11,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT004,2026-11,CR08,3,1,1,2,1,50.0,50.0,66.66666666666666,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT004,2026-11,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT004,2026-12,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT004,2026-12,CR02,3,1,1,2,1,50.0,50.0,66.66666666666666,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT004,2026-12,CR03,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT004,2026-12,CR04,3,3,0,3,0,0.0,100.0,100.0,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT004,2026-12,CR05,3,3,0,3,0,0.0,100.0,100.0,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT004,2026-12,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT004,2026-12,CR07,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT004,2026-12,CR08,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT004,2026-12,CR09,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT005,2026-11,CR01,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT005,2026-11,CR02,3,3,0,3,0,0.0,100.0,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT005,2026-11,CR03,3,3,0,3,0,0.0,100.0,100.0,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT005,2026-11,CR04,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT005,2026-11,CR05,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT005,2026-11,CR06,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT005,2026-11,CR07,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT005,2026-11,CR08,3,3,0,3,0,0.0,100.0,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT005,2026-11,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT005,2026-12,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT005,2026-12,CR02,3,3,0,3,0,0.0,100.0,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT005,2026-12,CR03,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT005,2026-12,CR04,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT005,2026-12,CR05,3,1,1,2,1,50.0,50.0,66.66666666666666,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT005,2026-12,CR06,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT005,2026-12,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT005,2026-12,CR08,3,3,0,3,0,0.0,100.0,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT005,2026-12,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT006,2026-11,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT006,2026-11,CR02,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT006,2026-11,CR03,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT006,2026-11,CR04,3,0,3,3,0,100.0,0.0,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT006,2026-11,CR05,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT006,2026-11,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT006,2026-11,CR07,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT006,2026-11,CR08,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT006,2026-11,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT006,2026-12,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT006,2026-12,CR02,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT006,2026-12,CR03,3,1,1,2,1,50.0,50.0,66.66666666666666,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT006,2026-12,CR04,3,0,2,2,1,100.0,0.0,66.66666666666666,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT006,2026-12,CR05,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT006,2026-12,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT006,2026-12,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT006,2026-12,CR08,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT006,2026-12,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT007,2026-11,CR01,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT007,2026-11,CR02,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT007,2026-11,CR03,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT007,2026-11,CR04,3,3,0,3,0,0.0,100.0,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT007,2026-11,CR05,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT007,2026-11,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT007,2026-11,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT007,2026-11,CR08,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT007,2026-11,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT007,2026-12,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT007,2026-12,CR02,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT007,2026-12,CR03,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT007,2026-12,CR04,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT007,2026-12,CR05,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT007,2026-12,CR06,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT007,2026-12,CR07,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT007,2026-12,CR08,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT007,2026-12,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT008,2026-11,CR01,3,1,1,2,1,50.0,50.0,66.66666666666666,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT008,2026-11,CR02,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT008,2026-11,CR03,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT008,2026-11,CR04,3,3,0,3,0,0.0,100.0,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT008,2026-11,CR05,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT008,2026-11,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT008,2026-11,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT008,2026-11,CR08,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT008,2026-11,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT008,2026-12,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT008,2026-12,CR02,3,3,0,3,0,0.0,100.0,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT008,2026-12,CR03,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT008,2026-12,CR04,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT008,2026-12,CR05,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT008,2026-12,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT008,2026-12,CR07,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT008,2026-12,CR08,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT008,2026-12,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT009,2026-11,CR01,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT009,2026-11,CR02,3,3,0,3,0,0.0,100.0,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT009,2026-11,CR03,3,0,0,0,3,,,0.0,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT009,2026-11,CR04,3,3,0,3,0,0.0,100.0,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT009,2026-11,CR05,3,1,1,2,1,50.0,50.0,66.66666666666666,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT009,2026-11,CR06,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT009,2026-11,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT009,2026-11,CR08,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT009,2026-11,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT009,2026-12,CR01,3,1,1,2,1,50.0,50.0,66.66666666666666,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT009,2026-12,CR02,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT009,2026-12,CR03,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT009,2026-12,CR04,3,3,0,3,0,0.0,100.0,100.0,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT009,2026-12,CR05,3,3,0,3,0,0.0,100.0,100.0,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT009,2026-12,CR06,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT009,2026-12,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT009,2026-12,CR08,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT009,2026-12,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT010,2026-11,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT010,2026-11,CR02,3,1,1,2,1,50.0,50.0,66.66666666666666,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT010,2026-11,CR03,3,1,1,2,1,50.0,50.0,66.66666666666666,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT010,2026-11,CR04,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT010,2026-11,CR05,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT010,2026-11,CR06,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT010,2026-11,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT010,2026-11,CR08,3,3,0,3,0,0.0,100.0,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT010,2026-11,CR09,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT010,2026-12,CR01,3,1,1,2,1,50.0,50.0,66.66666666666666,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT010,2026-12,CR02,3,3,0,3,0,0.0,100.0,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT010,2026-12,CR03,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT010,2026-12,CR04,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT010,2026-12,CR05,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT010,2026-12,CR06,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT010,2026-12,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT010,2026-12,CR08,3,3,0,3,0,0.0,100.0,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT010,2026-12,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT011,2026-11,CR01,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT011,2026-11,CR02,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT011,2026-11,CR03,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT011,2026-11,CR04,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT011,2026-11,CR05,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT011,2026-11,CR06,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT011,2026-11,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT011,2026-11,CR08,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT011,2026-11,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT011,2026-12,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT011,2026-12,CR02,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT011,2026-12,CR03,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT011,2026-12,CR04,3,3,0,3,0,0.0,100.0,100.0,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT011,2026-12,CR05,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT011,2026-12,CR06,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT011,2026-12,CR07,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT011,2026-12,CR08,3,3,0,3,0,0.0,100.0,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT011,2026-12,CR09,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT012,2026-11,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT012,2026-11,CR02,3,3,0,3,0,0.0,100.0,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT012,2026-11,CR03,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT012,2026-11,CR04,3,3,0,3,0,0.0,100.0,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT012,2026-11,CR05,3,3,0,3,0,0.0,100.0,100.0,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT012,2026-11,CR06,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT012,2026-11,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT012,2026-11,CR08,3,0,2,2,1,100.0,0.0,66.66666666666666,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT012,2026-11,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT012,2026-12,CR01,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT012,2026-12,CR02,3,3,0,3,0,0.0,100.0,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT012,2026-12,CR03,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT012,2026-12,CR04,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT012,2026-12,CR05,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT012,2026-12,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT012,2026-12,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT012,2026-12,CR08,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT012,2026-12,CR09,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT013,2026-11,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT013,2026-11,CR02,3,3,0,3,0,0.0,100.0,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT013,2026-11,CR03,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT013,2026-11,CR04,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT013,2026-11,CR05,3,0,3,3,0,100.0,0.0,100.0,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT013,2026-11,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT013,2026-11,CR07,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT013,2026-11,CR08,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT013,2026-11,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT013,2026-12,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT013,2026-12,CR02,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT013,2026-12,CR03,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT013,2026-12,CR04,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT013,2026-12,CR05,3,0,3,3,0,100.0,0.0,100.0,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT013,2026-12,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT013,2026-12,CR07,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT013,2026-12,CR08,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT013,2026-12,CR09,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT014,2026-11,CR01,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT014,2026-11,CR02,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT014,2026-11,CR03,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT014,2026-11,CR04,3,0,3,3,0,100.0,0.0,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT014,2026-11,CR05,3,0,3,3,0,100.0,0.0,100.0,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT014,2026-11,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT014,2026-11,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT014,2026-11,CR08,3,3,0,3,0,0.0,100.0,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT014,2026-11,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT014,2026-12,CR01,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT014,2026-12,CR02,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT014,2026-12,CR03,3,3,0,3,0,0.0,100.0,100.0,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT014,2026-12,CR04,3,0,3,3,0,100.0,0.0,100.0,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT014,2026-12,CR05,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT014,2026-12,CR06,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT014,2026-12,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT014,2026-12,CR08,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT014,2026-12,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT015,2026-11,CR01,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT015,2026-11,CR02,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT015,2026-11,CR03,3,0,1,1,2,100.0,0.0,33.33333333333333,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT015,2026-11,CR04,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT015,2026-11,CR05,3,3,0,3,0,0.0,100.0,100.0,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT015,2026-11,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT015,2026-11,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT015,2026-11,CR08,3,3,0,3,0,0.0,100.0,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT015,2026-11,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT015,2026-12,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT015,2026-12,CR02,3,3,0,3,0,0.0,100.0,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT015,2026-12,CR03,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT015,2026-12,CR04,3,3,0,3,0,0.0,100.0,100.0,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT015,2026-12,CR05,3,1,1,2,1,50.0,50.0,66.66666666666666,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT015,2026-12,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT015,2026-12,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT015,2026-12,CR08,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT015,2026-12,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT016,2026-11,CR01,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT016,2026-11,CR02,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT016,2026-11,CR03,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT016,2026-11,CR04,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT016,2026-11,CR05,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT016,2026-11,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT016,2026-11,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT016,2026-11,CR08,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT016,2026-11,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT016,2026-12,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT016,2026-12,CR02,3,3,0,3,0,0.0,100.0,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT016,2026-12,CR03,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT016,2026-12,CR04,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT016,2026-12,CR05,3,3,0,3,0,0.0,100.0,100.0,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT016,2026-12,CR06,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT016,2026-12,CR07,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT016,2026-12,CR08,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT016,2026-12,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT017,2026-11,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT017,2026-11,CR02,3,3,0,3,0,0.0,100.0,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT017,2026-11,CR03,3,1,1,2,1,50.0,50.0,66.66666666666666,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT017,2026-11,CR04,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT017,2026-11,CR05,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT017,2026-11,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT017,2026-11,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT017,2026-11,CR08,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT017,2026-11,CR09,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT017,2026-12,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT017,2026-12,CR02,3,3,0,3,0,0.0,100.0,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT017,2026-12,CR03,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT017,2026-12,CR04,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT017,2026-12,CR05,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT017,2026-12,CR06,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT017,2026-12,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT017,2026-12,CR08,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT017,2026-12,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT018,2026-11,CR01,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT018,2026-11,CR02,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT018,2026-11,CR03,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT018,2026-11,CR04,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT018,2026-11,CR05,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT018,2026-11,CR06,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT018,2026-11,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT018,2026-11,CR08,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT018,2026-11,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT018,2026-12,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT018,2026-12,CR02,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT018,2026-12,CR03,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT018,2026-12,CR04,3,0,3,3,0,100.0,0.0,100.0,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT018,2026-12,CR05,3,3,0,3,0,0.0,100.0,100.0,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT018,2026-12,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT018,2026-12,CR07,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT018,2026-12,CR08,3,3,0,3,0,0.0,100.0,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT018,2026-12,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT019,2026-11,CR01,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT019,2026-11,CR02,3,3,0,3,0,0.0,100.0,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT019,2026-11,CR03,3,1,1,2,1,50.0,50.0,66.66666666666666,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT019,2026-11,CR04,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT019,2026-11,CR05,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT019,2026-11,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT019,2026-11,CR07,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT019,2026-11,CR08,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT019,2026-11,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT019,2026-12,CR01,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT019,2026-12,CR02,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT019,2026-12,CR03,3,0,0,0,3,,,0.0,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT019,2026-12,CR04,3,3,0,3,0,0.0,100.0,100.0,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT019,2026-12,CR05,3,3,0,3,0,0.0,100.0,100.0,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT019,2026-12,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT019,2026-12,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT019,2026-12,CR08,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT019,2026-12,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT020,2026-11,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT020,2026-11,CR02,3,3,0,3,0,0.0,100.0,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT020,2026-11,CR03,3,1,1,2,1,50.0,50.0,66.66666666666666,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT020,2026-11,CR04,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT020,2026-11,CR05,3,3,0,3,0,0.0,100.0,100.0,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT020,2026-11,CR06,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT020,2026-11,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT020,2026-11,CR08,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT020,2026-11,CR09,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT020,2026-12,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT020,2026-12,CR02,3,3,0,3,0,0.0,100.0,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT020,2026-12,CR03,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT020,2026-12,CR04,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT020,2026-12,CR05,3,3,0,3,0,0.0,100.0,100.0,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT020,2026-12,CR06,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT020,2026-12,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT020,2026-12,CR08,3,3,0,3,0,0.0,100.0,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT020,2026-12,CR09,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT021,2026-11,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT021,2026-11,CR02,3,3,0,3,0,0.0,100.0,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT021,2026-11,CR03,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT021,2026-11,CR04,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT021,2026-11,CR05,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT021,2026-11,CR06,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT021,2026-11,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT021,2026-11,CR08,3,3,0,3,0,0.0,100.0,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT021,2026-11,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT021,2026-12,CR01,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT021,2026-12,CR02,3,3,0,3,0,0.0,100.0,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT021,2026-12,CR03,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT021,2026-12,CR04,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT021,2026-12,CR05,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT021,2026-12,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT021,2026-12,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT021,2026-12,CR08,3,1,1,2,1,50.0,50.0,66.66666666666666,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT021,2026-12,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT022,2026-11,CR01,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT022,2026-11,CR02,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT022,2026-11,CR03,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT022,2026-11,CR04,3,3,0,3,0,0.0,100.0,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT022,2026-11,CR05,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT022,2026-11,CR06,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT022,2026-11,CR07,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT022,2026-11,CR08,3,1,1,2,1,50.0,50.0,66.66666666666666,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT022,2026-11,CR09,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT022,2026-12,CR01,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT022,2026-12,CR02,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT022,2026-12,CR03,3,0,0,0,3,,,0.0,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT022,2026-12,CR04,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT022,2026-12,CR05,3,3,0,3,0,0.0,100.0,100.0,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT022,2026-12,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT022,2026-12,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT022,2026-12,CR08,3,3,0,3,0,0.0,100.0,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT022,2026-12,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT023,2026-11,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT023,2026-11,CR02,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT023,2026-11,CR03,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT023,2026-11,CR04,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT023,2026-11,CR05,3,1,1,2,1,50.0,50.0,66.66666666666666,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT023,2026-11,CR06,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT023,2026-11,CR07,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT023,2026-11,CR08,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT023,2026-11,CR09,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT023,2026-12,CR01,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT023,2026-12,CR02,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT023,2026-12,CR03,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT023,2026-12,CR04,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT023,2026-12,CR05,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT023,2026-12,CR06,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT023,2026-12,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT023,2026-12,CR08,3,1,1,2,1,50.0,50.0,66.66666666666666,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT023,2026-12,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT024,2026-11,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT024,2026-11,CR02,3,3,0,3,0,0.0,100.0,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT024,2026-11,CR03,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT024,2026-11,CR04,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT024,2026-11,CR05,3,3,0,3,0,0.0,100.0,100.0,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT024,2026-11,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT024,2026-11,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT024,2026-11,CR08,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT024,2026-11,CR09,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT024,2026-12,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT024,2026-12,CR02,3,0,1,1,2,100.0,0.0,33.33333333333333,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT024,2026-12,CR03,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT024,2026-12,CR04,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT024,2026-12,CR05,3,3,0,3,0,0.0,100.0,100.0,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT024,2026-12,CR06,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT024,2026-12,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT024,2026-12,CR08,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT024,2026-12,CR09,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT025,2026-11,CR01,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT025,2026-11,CR02,3,2,0,2,1,0.0,100.0,66.66666666666666,2º Turno,esclarecimento,2,Esclarecimento,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT025,2026-11,CR03,3,3,0,3,0,0.0,100.0,100.0,2º Turno,emergencia,3,Emergência,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT025,2026-11,CR04,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,escrita,4,Escrita,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT025,2026-11,CR05,3,1,1,2,1,50.0,50.0,66.66666666666666,2º Turno,scripts,5,Scripts,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT025,2026-11,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT025,2026-11,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT025,2026-11,CR08,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT025,2026-11,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-11-01,2026,11,4,202611,Novembro,Novembro/2026
+AT025,2026-12,CR01,3,3,0,3,0,0.0,100.0,100.0,2º Turno,dominio_servico,1,Domínio de serviço,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT025,2026-12,CR02,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,esclarecimento,2,Esclarecimento,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT025,2026-12,CR03,3,1,0,1,2,0.0,100.0,33.33333333333333,2º Turno,emergencia,3,Emergência,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT025,2026-12,CR04,3,0,2,2,1,100.0,0.0,66.66666666666666,2º Turno,escrita,4,Escrita,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT025,2026-12,CR05,3,1,2,3,0,66.66666666666666,33.33333333333333,100.0,2º Turno,scripts,5,Scripts,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT025,2026-12,CR06,3,3,0,3,0,0.0,100.0,100.0,2º Turno,personalizacao,6,Personalização,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT025,2026-12,CR07,3,3,0,3,0,0.0,100.0,100.0,2º Turno,cortesia_confianca,7,Cortesia e confiança,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT025,2026-12,CR08,3,2,1,3,0,33.33333333333333,66.66666666666666,100.0,2º Turno,comunicacao_efetiva,8,Comunicação efetiva,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026
+AT025,2026-12,CR09,3,3,0,3,0,0.0,100.0,100.0,2º Turno,controle_emocional,9,Controle emocional,2026-12-01,2026,12,4,202612,Dezembro,Dezembro/2026

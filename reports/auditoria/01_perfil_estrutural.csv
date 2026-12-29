@@ -1,0 +1,14 @@
+﻿coluna,tipo_recebido,total_registros,total_nulos,valores_distintos,pct_nulos
+id_avaliacao,string,153,2,148,1.3071895424836601
+id_atendente,string,153,0,26,0.0
+competencia,string,153,0,4,0.0
+numero_avaliacao,string,153,0,3,0.0
+dominio_servico,string,153,6,2,3.9215686274509802
+esclarecimento,string,153,16,4,10.457516339869281
+emergencia,string,153,71,4,46.40522875816993
+escrita,string,153,6,3,3.9215686274509802
+scripts,string,153,12,4,7.8431372549019605
+personalizacao,string,153,8,2,5.228758169934641
+cortesia_confianca,string,153,5,2,3.2679738562091507
+comunicacao_efetiva,string,153,10,3,6.535947712418301
+controle_emocional,string,153,6,2,3.9215686274509802

@@ -1,0 +1,8 @@
+﻿tipo_inconsistencia,dimensao_qualidade,quantidade,participacao_pct
+Duplicidade,Unicidade,3,17.647058823529413
+Registro incompleto,Completude,2,11.76470588235294
+Registro órfão,Integridade referencial,2,11.76470588235294
+Valor inválido,Validade,4,23.52941176470588
+Despadronização textual,Padronização,4,23.52941176470588
+Competência inválida,Validade temporal,2,11.76470588235294
+Competência fora do período,Validade de negócio,0,0.0
